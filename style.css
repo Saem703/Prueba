@@ -1,0 +1,133 @@
+#main-header{
+    background: #333;
+    color: white;
+    height: 80px;
+}
+#main-header a{
+    color: white;
+}
+
+#logo-header{
+    float: left;
+    padding: 2px 0 0 20px;
+    text-decoration: none;
+    
+}
+#logo-header .site-name{
+    display: block;
+    font-weight: 700;
+    font-size: 30px;
+    
+}
+#logo-header .site-desc {
+    display: block;
+    font-weight: 300;
+    font-size: 0.8em;
+    color: #ffffff;
+}
+
+nav{
+    float: right;
+}
+nav ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    padding-right: 20px;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 40px;
+}
+nav ul li a{
+    display: block;
+    padding: 0 9px;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    background: #bdb6b5;
+}
+
+
+li{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    float: left;
+    font-size: 20px;
+}
+li:hover{
+    background-color: #938f8f;
+    transition: 3s;
+    transform: translateY(-4px);
+}
+#main-header{
+    background: #383636;
+    color: white;
+    height: 60px;
+    width: 100%;
+    
+}
+
+body{
+    background-image: url(descarga.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin-top: 0;
+}
+h1{
+    color: #3a3939;
+    text-align: center;
+}
+p{
+    color: #565353;
+}
+input,textarea{
+    border: 1px;
+    border-radius: 5px;
+    outline: 1px;
+    width: 300px;
+}
+.field{
+    border: solid 1px #ccc;
+    padding: 10px;
+}
+.field:hover{
+    border-color: #565353;
+}
+.center-content{
+    text-align: center;
+}
+legend{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+form{
+    border-radius: 3px;
+    position: relative;
+    width: 480px;
+    height: 400px;
+    color: #999;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: transparent;
+    backdrop-filter: blur(8px);
+    border: 2px solid;
+}
+.btn{
+    border-radius: 6px;
+    display: inline-block;
+    padding: 25px;
+    height: 30px;
+    text-decoration: none;
+    background-color: transparent ;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+}
+.cover{
+    object-fit: cover;
+}
+label{
+    color: black;
+}

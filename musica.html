@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>GIF con música</title>
+    <style>
+        body {
+            text-align: center;
+            background-color: #222;
+            color: #fff;
+            font-family: sans-serif;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            background-color: #08f;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #05c;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>GIF animado con música</h1>
+
+    <!-- Tenor GIF embebido -->
+    <div style="display: flex; justify-content: center; margin: 20px 0;">
+        <img src="fnf-gf.gif" alt="Fnf Gf" style="width:100px; height:auto; display:block; margin:auto; background:transparent;">
+    <!-- Eliminado el botón duplicado de pausa para que solo haya un control de pausa abajo -->
+
+    <!-- Audio -->
+    <audio id="miAudio" src="tu-musica.mp3" loop></audio>
+
+    <!-- Botones de control -->
+    <div>
+        <button onclick="document.getElementById('miAudio').play()">▶️ Reproducir música</button>
+        <button onclick="document.getElementById('miAudio').pause()">⏸️ Pausar música</button>
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,14 @@
+.item{
+    background: red;
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+    clip-path: circle(50% at top left);
+    transition-property: clip-path;
+    transition-duration: 2s;
+    transition-timing-function: ease-out;
+    transition-delay: 2s; 
+}
+.container:hover .item{
+    clip-path: circle(150% at top left);
+}

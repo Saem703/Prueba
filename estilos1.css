@@ -1,0 +1,62 @@
+:root{
+    --clippy:  polygon(0 0, 0 100%, 0 0, 0% 100%);
+}
+body{
+    background: #f2f2;
+    height: 100vh;
+    display: flex;
+}
+.texts{
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start ;
+}
+.name{
+    font-size: 3rem;
+    margin-bottom:.5em ;
+}
+.hola{
+    font-size: 2rem ;
+    font-weight: 300;
+    --clippy:  circle(0.5% at 50% 50%);
+
+}
+
+
+.item{
+    position: relative;
+    padding-left: 1rem;
+    transition: color .1s;
+    
+}
+
+.item::before{
+    content: "" ;
+    display: block;
+    background: cornflowerblue;
+    width: 120%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    clip-path: var(--clippy);
+    transition: clip-path 2s;
+}
+
+.hola::before{
+    background: cadetblue;
+}
+.name.item:hover::before{
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+.name.item:hover + .hola::before{
+    clip-path: circle(150% at 50% 50%);
+    transition: clip-path 1.5s 2s;
+}
+.name:hover,
+.name:hover + .hola{
+    color:#fff;
+
+}
